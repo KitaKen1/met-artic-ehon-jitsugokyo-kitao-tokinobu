@@ -1,0 +1,6 @@
+record,object,accession,artist field,source
+2017 MetObjects.csv,57838,JIB147,Unidentified Artist,https://github.com/metmuseum/openaccess/blob/0e86941e7e51db54951cfe74c801cfcc6897c9cd/MetObjects.csv
+2023 MetObjects.csv,57838,JIB147,Unidentified artist,https://github.com/metmuseum/openaccess/blob/8d9720c6e3be411e579a5eacfb9dec3f83d9da2b/MetObjects.csv
+2026-01-30 Wayback (UTC),57838,JIB147,Unidentified artist,https://web.archive.org/web/20260130194357/https://www.metmuseum.org/art/collection/search/57838
+Met Collection API as checked 2026-12-25 JST,57838,JIB147,Unidentified artist,https://collectionapi.metmuseum.org/public/collection/v1/objects/57838
+Art Institute of Chicago API as checked 2026-12-25 JST (proposed match for ARC 7-1-39),231965,2023.1718,Artist unknown (Japanese),https://api.artic.edu/api/v1/artworks/231965

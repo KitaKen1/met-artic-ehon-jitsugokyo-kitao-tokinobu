@@ -1,0 +1,8 @@
+.DS_Store
+*.eml
+__pycache__/
+*.pyc
+/sources/
+/medium/
+/met-feedback*
+/met-issue*
